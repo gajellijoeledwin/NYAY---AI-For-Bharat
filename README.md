@@ -262,8 +262,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **AWS Hackathon 2026** | **Category**: Generative AI for Social Good
 
-[![GitHub](https://img.shields.io/badge/GitHub-Team_AIVORIA-181717?style=for-the-badge&logo=github)](https://github.com/team-aivoria)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/joel-edwin)
+[![GitHub](https://img.shields.io/badge/GitHub-Team_AIVORIA-181717?style=for-the-badge&logo=github)](https://github.com/gajellijoeledwin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gajelli-joel-edwin/)
 
 </div>
 
